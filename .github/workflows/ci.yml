@@ -3,6 +3,9 @@ name: Docs CI
 on:
   pull_request:
     branches: [main]
+  push:
+    branches: ['feat/**']
+    paths: ['.github/workflows/ci.yml']
 
 permissions:
   contents: read
