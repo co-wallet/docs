@@ -1,0 +1,7 @@
+globs:
+  - '**/*.md'
+config:
+  default: false
+  MD039: true # No spaces inside link labels.
+  MD042: true # No empty links.
+  MD047: true # End files with a newline.
